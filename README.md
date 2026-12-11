@@ -45,3 +45,4 @@
 
 - Blog: [connor.engineer](https://connor.engineer)
 - GitHub: [@0xConnorRhodes](https://github.com/0xConnorRhodes)
+- [Ptolemaios Labs](https://github.com/orgs/ptolemaios-labs/repositories)
