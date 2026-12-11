@@ -34,6 +34,7 @@
 
 ### Utilities
 
+- **[android-audio-preamp](https://github.com/0xConnorRhodes/android-audio-preamp)** - A global preamp for all Android system media audio: one slider, -24 to +15 dB, applied to every app
 - **[cloud-diff-backup](https://github.com/0xConnorRhodes/cloud-diff-backup)** - An rclone backup script that shows local changes before syncing
 - **[csv-db-rb](https://github.com/0xConnorRhodes/csv-db-rb)** - Work with a local database stored as a CSV file, in Ruby
 - **[ruby-modules](https://github.com/0xConnorRhodes/ruby-modules)** - Custom Ruby modules I use frequently
