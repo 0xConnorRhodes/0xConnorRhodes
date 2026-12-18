@@ -44,6 +44,7 @@
 - **[verkada-api-rb](https://github.com/0xConnorRhodes/verkada-api-rb)** - A Ruby module for the Verkada API, with dedicated methods and usage examples
 - **[vcc-checker](https://github.com/0xConnorRhodes/vcc-checker)** - Verkada Command Connector script that analyzes a camera list for compatibility and channel counts
 - **[verkada-multiple-credentials-report](https://github.com/0xConnorRhodes/verkada-multiple-credentials-report)** - PowerShell report of access users with two or more credentials, with resumable progress and retry
+- **[verkada-legacy-credential-import](https://github.com/0xConnorRhodes/verkada-legacy-credential-import)** - PowerShell tool that migrates legacy access card numbers into Verkada Command when facility codes are unknown, adding each card under every candidate facility code
 
 ### Utilities
 
