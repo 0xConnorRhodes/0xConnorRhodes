@@ -46,6 +46,7 @@
 - **[verkada-multiple-credentials-report](https://github.com/0xConnorRhodes/verkada-multiple-credentials-report)** - PowerShell report of access users with two or more credentials, with resumable progress and retry
 - **[verkada-legacy-credential-import](https://github.com/0xConnorRhodes/verkada-legacy-credential-import)** - PowerShell tool that migrates legacy access card numbers into Verkada Command when facility codes are unknown, adding each card under every candidate facility code
 - **[advanced-ac-configurator](https://github.com/0xConnorRhodes/advanced-ac-configurator)** - Declarative, idempotent Verkada Access Control setup from a spreadsheet, one access group and access level per classroom
+- **[verkada-api-tester](https://github.com/0xConnorRhodes/verkada-api-tester)** - Declarative functional tests for the Verkada public API, including the commercial regions and GovCloud: YAML suites that check status codes, validate response schemas, and confirm the documented fields come back
 
 ### Utilities
 
